@@ -43,6 +43,14 @@ We never sell, rent, or trade your personal information. Your test results and i
 
 We use trusted third-party tools to operate this site and our business, including website hosting, appointment scheduling, payment processing, and laboratory analysis partners. These providers receive only the information necessary to perform their function and are not permitted to use it for their own purposes.
 
+## Text Messaging and Mobile Information
+
+Arch Environmental Group LLC sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from Arch Environmental Group LLC. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (559) 296-2088. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. Arch Environmental Group LLC collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
+
 ## Cookies and Analytics
 
 This site uses cookies and similar technologies for basic functionality and anonymous analytics. You can disable cookies in your browser settings; the site will continue to work, though some features may behave differently.
