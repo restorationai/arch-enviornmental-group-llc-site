@@ -58,7 +58,7 @@ export const brand = {
   imagesBase: "https://images.archenviroservice.com",
   googleMapsApiKey: "",
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
-  ga4MeasurementId: "",
+  ga4MeasurementId: "G-QF2RVBMZC8",
   clarityProjectId: "zkt1atfko4",
   logoUrl: "/images/logo.png",
   licenseNumbers: [] as string[],
