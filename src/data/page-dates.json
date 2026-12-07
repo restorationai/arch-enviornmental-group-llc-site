@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-03"
  },
  "/about/": {
@@ -32,7 +32,7 @@
   "published": "2026-11-03"
  },
  "/blog/asbestos-testing-cost-ca/": {
-  "modified": "2026-10-29",
+  "modified": "2026-12-07",
   "published": "2026-09-22"
  },
  "/blog/asbestos-testing-cost-visalia-ca/": {
@@ -64,7 +64,7 @@
   "published": "2026-12-02"
  },
  "/blog/black-mold-testing-cost-in-kingsburg-ca/": {
-  "modified": "2026-11-16",
+  "modified": "2026-12-07",
   "published": "2026-11-16"
  },
  "/blog/black-mold-testing-cost-in-visalia-ca/": {
@@ -104,7 +104,7 @@
   "published": "2026-10-30"
  },
  "/blog/lead-testing-kingsburg/": {
-  "modified": "2026-11-09",
+  "modified": "2026-12-07",
   "published": "2026-09-20"
  },
  "/blog/lead-testing/": {
@@ -116,7 +116,7 @@
   "published": "2026-11-10"
  },
  "/blog/mold-inspection-cost/": {
-  "modified": "2026-11-14",
+  "modified": "2026-12-07",
   "published": "2026-09-14"
  },
  "/blog/mold-inspection-testing-cost-ca/": {
@@ -128,19 +128,19 @@
   "published": "2026-08-28"
  },
  "/blog/mold-testing-kingsburg/": {
-  "modified": "2026-10-29",
+  "modified": "2026-12-07",
   "published": "2026-09-18"
  },
  "/blog/mold-testing/": {
-  "modified": "2026-11-14",
+  "modified": "2026-12-07",
   "published": "2026-09-24"
  },
  "/blog/signs-of-bad-indoor-air-quality/": {
-  "modified": "2026-11-09",
+  "modified": "2026-12-07",
   "published": "2026-09-02"
  },
  "/blog/who-to-call-for-asbestos-testing-in-bakersfield-ca/": {
-  "modified": "2026-10-29",
+  "modified": "2026-12-07",
   "published": "2026-10-14"
  },
  "/blog/who-to-call-for-asbestos-testing-in-fresno-ca/": {
@@ -148,7 +148,7 @@
   "published": "2026-10-12"
  },
  "/blog/who-to-call-for-asbestos-testing-in-kingsburg-ca/": {
-  "modified": "2026-10-29",
+  "modified": "2026-12-07",
   "published": "2026-10-02"
  },
  "/blog/who-to-call-for-asbestos-testing-in-visalia-ca/": {
@@ -180,7 +180,7 @@
   "published": "2026-11-12"
  },
  "/blog/who-to-call-for-water-testing-in-kingsburg-ca/": {
-  "modified": "2026-10-29",
+  "modified": "2026-12-07",
   "published": "2026-10-07"
  },
  "/blog/why-independent-mold-testing-matters/": {
@@ -212,7 +212,7 @@
   "published": "2026-09-03"
  },
  "/service-areas/bakersfield-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-06"
  },
  "/service-areas/bakersfield-ca/allergen-testing/": {
@@ -255,10 +255,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-06"
  },
- "/service-areas/bakersfield-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-06"
- },
  "/service-areas/bakersfield-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-06"
@@ -276,7 +272,7 @@
   "published": "2026-09-06"
  },
  "/service-areas/clovis-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-03"
  },
  "/service-areas/clovis-ca/allergen-testing/": {
@@ -319,10 +315,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-04"
  },
- "/service-areas/clovis-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-04"
- },
  "/service-areas/clovis-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-04"
@@ -340,7 +332,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/dinuba-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-03"
  },
  "/service-areas/dinuba-ca/allergen-testing/": {
@@ -383,10 +375,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-04"
  },
- "/service-areas/dinuba-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-04"
- },
  "/service-areas/dinuba-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-04"
@@ -404,7 +392,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/easton-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-20"
  },
  "/service-areas/easton-ca/allergen-testing/": {
@@ -447,10 +435,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
- "/service-areas/easton-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-20"
- },
  "/service-areas/easton-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
@@ -472,7 +456,7 @@
   "published": "2026-10-02"
  },
  "/service-areas/fowler-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-03"
  },
  "/service-areas/fowler-ca/allergen-testing/": {
@@ -515,10 +499,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-04"
  },
- "/service-areas/fowler-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-04"
- },
  "/service-areas/fowler-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-04"
@@ -536,7 +516,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/fresno-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-03"
  },
  "/service-areas/fresno-ca/allergen-testing/": {
@@ -579,10 +559,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-04"
  },
- "/service-areas/fresno-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-04"
- },
  "/service-areas/fresno-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-04"
@@ -600,7 +576,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/hanford-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-07"
  },
  "/service-areas/hanford-ca/allergen-testing/": {
@@ -643,10 +619,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-07"
  },
- "/service-areas/hanford-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-07"
- },
  "/service-areas/hanford-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-07"
@@ -664,7 +636,7 @@
   "published": "2026-09-07"
  },
  "/service-areas/ivanhoe-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-20"
  },
  "/service-areas/ivanhoe-ca/allergen-testing/": {
@@ -707,10 +679,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
- "/service-areas/ivanhoe-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-20"
- },
  "/service-areas/ivanhoe-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
@@ -732,7 +700,7 @@
   "published": "2026-10-02"
  },
  "/service-areas/lemoore-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-07"
  },
  "/service-areas/lemoore-ca/allergen-testing/": {
@@ -775,10 +743,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-07"
  },
- "/service-areas/lemoore-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-07"
- },
  "/service-areas/lemoore-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-07"
@@ -796,7 +760,7 @@
   "published": "2026-09-07"
  },
  "/service-areas/minkler-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-20"
  },
  "/service-areas/minkler-ca/allergen-testing/": {
@@ -839,10 +803,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
- "/service-areas/minkler-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-20"
- },
  "/service-areas/minkler-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
@@ -860,7 +820,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/orange-cove-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-20"
  },
  "/service-areas/orange-cove-ca/allergen-testing/": {
@@ -903,10 +863,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
- "/service-areas/orange-cove-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-20"
- },
  "/service-areas/orange-cove-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
@@ -924,7 +880,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/parlier-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-20"
  },
  "/service-areas/parlier-ca/allergen-testing/": {
@@ -967,10 +923,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
- "/service-areas/parlier-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-20"
- },
  "/service-areas/parlier-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
@@ -988,7 +940,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/porterville-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-07"
  },
  "/service-areas/porterville-ca/allergen-testing/": {
@@ -1031,10 +983,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-07"
  },
- "/service-areas/porterville-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-07"
- },
  "/service-areas/porterville-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-07"
@@ -1052,7 +1000,7 @@
   "published": "2026-09-07"
  },
  "/service-areas/reedley-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-03"
  },
  "/service-areas/reedley-ca/allergen-testing/": {
@@ -1095,10 +1043,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-04"
  },
- "/service-areas/reedley-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-04"
- },
  "/service-areas/reedley-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-04"
@@ -1116,7 +1060,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/riverdale-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-20"
  },
  "/service-areas/riverdale-ca/allergen-testing/": {
@@ -1159,10 +1103,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
- "/service-areas/riverdale-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-20"
- },
  "/service-areas/riverdale-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
@@ -1180,7 +1120,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/sanger-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-03"
  },
  "/service-areas/sanger-ca/allergen-testing/": {
@@ -1223,10 +1163,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-04"
  },
- "/service-areas/sanger-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-04"
- },
  "/service-areas/sanger-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-04"
@@ -1244,7 +1180,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/selma-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-03"
  },
  "/service-areas/selma-ca/allergen-testing/": {
@@ -1287,10 +1223,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-04"
  },
- "/service-areas/selma-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-04"
- },
  "/service-areas/selma-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-04"
@@ -1308,7 +1240,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/squaw-valley-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-20"
  },
  "/service-areas/squaw-valley-ca/allergen-testing/": {
@@ -1336,7 +1268,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/squaw-valley-ca/indoor-air-quality-testing/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-20"
  },
  "/service-areas/squaw-valley-ca/lead-paint-testing/": {
@@ -1348,10 +1280,6 @@
   "published": "2026-09-20"
  },
  "/service-areas/squaw-valley-ca/post-flood-mold-assessment/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-20"
- },
- "/service-areas/squaw-valley-ca/radon-testing/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
@@ -1372,7 +1300,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/tulare-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-07"
  },
  "/service-areas/tulare-ca/allergen-testing/": {
@@ -1415,10 +1343,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-07"
  },
- "/service-areas/tulare-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-07"
- },
  "/service-areas/tulare-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-07"
@@ -1436,7 +1360,7 @@
   "published": "2026-09-07"
  },
  "/service-areas/visalia-ca/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-03"
  },
  "/service-areas/visalia-ca/allergen-testing/": {
@@ -1479,10 +1403,6 @@
   "modified": "2026-12-06",
   "published": "2026-09-04"
  },
- "/service-areas/visalia-ca/radon-testing/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-04"
- },
  "/service-areas/visalia-ca/remediation-oversight/": {
   "modified": "2026-12-06",
   "published": "2026-09-04"
@@ -1500,7 +1420,7 @@
   "published": "2026-09-04"
  },
  "/services/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-03"
  },
  "/services/allergen-testing/": {
@@ -1528,7 +1448,7 @@
   "published": "2026-09-04"
  },
  "/services/indoor-air-quality-testing/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-04"
  },
  "/services/lead-paint-testing/": {
@@ -1540,10 +1460,6 @@
   "published": "2026-09-03"
  },
  "/services/post-flood-mold-assessment/": {
-  "modified": "2026-12-06",
-  "published": "2026-09-04"
- },
- "/services/radon-testing/": {
   "modified": "2026-12-06",
   "published": "2026-09-04"
  },
