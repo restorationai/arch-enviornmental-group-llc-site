@@ -86,6 +86,6 @@ If you're staring at a dark patch on a ceiling in Kingsburg and the option perio
 
 **About Arch Environmental Group LLC**
 
-The company is an independent environmental testing business based in Kingsburg, CA, serving the Central Valley including Fresno, Visalia, Clovis, Selma, and Reedley. Its inspectors hold certification as a Certified Asbestos Consultant, Lead Inspector Assessor, and NIOSH 582 Microscopist, and the company is licensed and insured. Testing covers mold, indoor air quality, asbestos, lead, water quality, and radon, with every sample analyzed by an accredited third-party laboratory and no remediation work performed in-house.
+The company is an independent environmental testing business based in Kingsburg, CA, serving the Central Valley including Fresno, Visalia, Clovis, Selma, and Reedley. Its inspectors hold certification as a Certified Asbestos Consultant, Lead Inspector Assessor, and NIOSH 582 Microscopist, and the company is licensed and insured. Testing covers mold, indoor air quality, asbestos, lead, and water quality, with every sample analyzed by an accredited third-party laboratory and no remediation work performed in-house.
 
 **Need help now?** [Call Arch Environmental Group LLC at (559) 296-2088](tel:+15592962088).

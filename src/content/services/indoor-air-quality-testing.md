@@ -21,7 +21,7 @@ You've changed the HVAC filter, opened the windows, and still can't shake the he
 
 ## What indoor air quality testing actually involves
 
-An IAQ assessment is not a single swab or a consumer-grade monitor from a hardware store. A thorough inspection samples for multiple contaminant categories simultaneously, because indoor air problems rarely have a single source. Depending on the building's history and the symptoms being reported, testing may cover airborne particulates (PM2.5 and PM10), mold spores and fungal fragments, volatile organic compounds (VOCs) from adhesives, paints, and cleaning products, carbon monoxide and carbon dioxide, formaldehyde, radon, and, in older Central Valley construction, asbestos fibers disturbed by renovation or deterioration.
+An IAQ assessment is not a single swab or a consumer-grade monitor from a hardware store. A thorough inspection samples for multiple contaminant categories simultaneously, because indoor air problems rarely have a single source. Depending on the building's history and the symptoms being reported, testing may cover airborne particulates (PM2.5 and PM10), mold spores and fungal fragments, volatile organic compounds (VOCs) from adhesives, paints, and cleaning products, carbon monoxide and carbon dioxide, formaldehyde, and, in older Central Valley construction, asbestos fibers disturbed by renovation or deterioration.
 
 Arch Environmental Group holds certifications as a Certified Asbestos Consultant and Lead Inspector/Assessor, with a NIOSH 582 Microscopist credential for fiber identification. That matters here: fiber analysis requires laboratory microscopy, not just a field meter, and the credential determines whether the results hold up in a disclosure, a remediation scope, or a legal proceeding.
 
@@ -43,7 +43,7 @@ Most residential inspections take two to four hours on-site. Laboratory turnarou
 
 ## What separates a good air quality inspection from a bad one
 
-The most common failure in IAQ testing is sampling for only one contaminant when the building has multiple potential sources. A mold-only test misses the VOCs from the spray foam installed during the same renovation. A radon test alone does not explain why second-floor occupants are symptomatic while the basement reads clean.
+The most common failure in IAQ testing is sampling for only one contaminant when the building has multiple potential sources. A mold-only test misses the VOCs from the spray foam installed during the same renovation.
 
 A second common problem is the absence of outdoor controls. Indoor mold spore counts mean almost nothing without a simultaneous outdoor sample taken under similar conditions. Reporting a raw indoor number without context is how an inspector can alarm a homeowner about concentrations that are actually normal for the season and region.
 
@@ -57,7 +57,7 @@ Typical costs for residential and light-commercial IAQ testing depend heavily on
 
 | Scenario | Typical industry range |
 |---|---|
-| Single-contaminant screen (radon or CO), one zone | $150 to $350 |
+| Single-contaminant screen (CO or CO₂), one zone | $150 to $350 |
 | Mold spore sampling, 3–5 rooms with outdoor control | $400 to $800 |
 | Full residential IAQ panel (mold, VOCs, particulates, CO/CO₂) | $800 to $1,800 |
 | Asbestos bulk sampling, pre-renovation (per sample, lab included) | $25 to $75 per sample |

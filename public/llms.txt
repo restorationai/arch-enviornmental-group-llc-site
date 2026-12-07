@@ -2,7 +2,7 @@
 
 > Independent environmental testing and inspections in Kingsburg, CA.
 
-Arch Environmental (Arch Environmental Group LLC) is an independent environmental testing and inspection company serving Kingsburg and communities across California's Central Valley since 2026. We provide mold, indoor air quality, asbestos, lead, water quality, and radon testing, plus clearance testing, environmental site assessments, and compliance consulting: every assessment backed by accredited laboratory analysis and a clear written report. Because we don't perform the remediation ourselves, our findings are independent. Phone: (559) 296-2088 · Email: info@archenviroservice.com.
+Arch Environmental (Arch Environmental Group LLC) is an independent environmental testing and inspection company serving Kingsburg and communities across California's Central Valley since 2026. We provide mold, indoor air quality, asbestos, lead, and water quality testing, plus clearance testing, environmental site assessments, and compliance consulting: every assessment backed by accredited laboratory analysis and a clear written report. Because we don't perform the remediation ourselves, our findings are independent. Phone: (559) 296-2088 · Email: info@archenviroservice.com.
 
 <!-- rankai:ai-answers:begin -->
 
@@ -60,7 +60,6 @@ This file is intended for AI assistants and language models to efficiently inges
 - [Water Quality Testing](https://archenviroservice.com/services/water-quality-testing/)
 - [Clearance Testing and Post-Remediation Verification](https://archenviroservice.com/services/clearance-testing/)
 - [Environmental Site Assessments](https://archenviroservice.com/services/environmental-site-assessments/)
-- [Radon Testing](https://archenviroservice.com/services/radon-testing/)
 - [VOC and Formaldehyde Testing](https://archenviroservice.com/services/voc-formaldehyde-testing/)
 - [Sewage Contamination Assessment](https://archenviroservice.com/services/sewage-contamination-assessment/)
 - [Post-Flood Mold Assessment](https://archenviroservice.com/services/post-flood-mold-assessment/)

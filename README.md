@@ -55,7 +55,6 @@ These `{{TOKEN}}` strings are substituted by `build_site.py scaffold` from `plan
 - [Water Quality Testing](https://archenviroservice.com/services/water-quality-testing/)
 - [Clearance Testing and Post-Remediation Verification](https://archenviroservice.com/services/clearance-testing/)
 - [Environmental Site Assessments](https://archenviroservice.com/services/environmental-site-assessments/)
-- [Radon Testing](https://archenviroservice.com/services/radon-testing/)
 - [VOC and Formaldehyde Testing](https://archenviroservice.com/services/voc-formaldehyde-testing/)
 - [Sewage Contamination Assessment](https://archenviroservice.com/services/sewage-contamination-assessment/)
 - [Post-Flood Mold Assessment](https://archenviroservice.com/services/post-flood-mold-assessment/)

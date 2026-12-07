@@ -63,4 +63,4 @@ If a wall, ceiling, or flooring material in your home or project has you wonderi
 
 **About Arch Environmental Group LLC**
 
-Arch Environmental Group LLC is an independent environmental testing company based in Kingsburg, CA, licensed and insured, with inspectors holding Certified Asbestos Consultant, Lead Inspector Assessor, and NIOSH 582 Microscopist credentials. The company handles asbestos, mold, lead, air quality, water, and radon testing across the Central Valley, with all samples analyzed by accredited third-party laboratories so results stay independent of any remediation outcome.
+Arch Environmental Group LLC is an independent environmental testing company based in Kingsburg, CA, licensed and insured, with inspectors holding Certified Asbestos Consultant, Lead Inspector Assessor, and NIOSH 582 Microscopist credentials. The company handles asbestos, mold, lead, air quality, and water testing across the Central Valley, with all samples analyzed by accredited third-party laboratories so results stay independent of any remediation outcome.
