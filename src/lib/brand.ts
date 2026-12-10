@@ -69,7 +69,7 @@ export const brand = {
   // Operator-confirmed "licensed & insured" attestation from plan-input.json —
   // lets the TrustStrip show the badge before a license number is on file.
   licensedInsuredAttested: true as boolean,
-  certifications: ["Certified Asbestos Consultant - Lead Inspector Assessor - Niosh 582 Microscopist"] as string[],
+  certifications: ["Cal/OSHA Certified Asbestos Consultant", "NIOSH 582 equivalent, Air Sampling and Analysis of Airborne Asbestos"] as string[],
   trustBadges: ["Licensed & Insured", "Locally Owned & Operated"] as string[],
   jobPhotos: ["https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1788198240333/job-photos/posted/gbp-AF1QipP_oOaq_QKclHVY_CyyHUCdSM40YaPiLMwkcI2L.jpg", "https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1788198240333/job-photos/posted/gbp-AF1QipMaoLUWkMueci2hfb4iIhcPPR3CS4j8Apj1a4BN.jpg"] as string[],
   sameAsUrls: ["https://maps.google.com/maps?cid=9272624602537153844", "https://www.dnb.com/business-directory/company-profiles.arch_environmental_group_inc.e04473bb7ca4e77b95cfa7cee4f361c9.html", "https://www.glassdoor.com/Reviews/Arch-Environmental-Group--Anonymous-Employee-Former-Employee-Reviews-EI_IE483211.0,24_KO25,60.htm", "https://homeguide.com/ca/hanford/water-damage-restoration/arch-enviornmental-group-llc-h6MfKMIQ8"] as string[],
