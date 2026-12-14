@@ -60,7 +60,7 @@ export const brand = {
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
   ga4MeasurementId: "G-QF2RVBMZC8",
   clarityProjectId: "zkt1atfko4",
-  logoUrl: "/images/logo.png",
+  logoUrl: "/images/logo.png?v=20261214",
   licenseNumbers: [] as string[],
   licenseAuthority: "",
   // State license-verification page — the footer links the license number here.
