@@ -219,6 +219,26 @@
   "modified": "2026-12-14",
   "published": "2026-09-03"
  },
+ "/service-areas/avenal-ca/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/avenal-ca/compliance-consulting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/avenal-ca/environmental-site-assessments/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/avenal-ca/indoor-air-quality-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/avenal-ca/water-quality-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/bakersfield-ca/": {
   "modified": "2026-12-14",
   "published": "2026-09-06"
@@ -462,6 +482,30 @@
  "/service-areas/farmersville-ca/": {
   "modified": "2026-12-14",
   "published": "2026-10-02"
+ },
+ "/service-areas/farmersville-ca/compliance-consulting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/farmersville-ca/environmental-site-assessments/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/farmersville-ca/lead-paint-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/farmersville-ca/post-flood-mold-assessment/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/farmersville-ca/sewage-contamination-assessment/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/farmersville-ca/water-quality-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/fowler-ca/": {
   "modified": "2026-12-14",
@@ -766,6 +810,38 @@
  "/service-areas/lemoore-ca/water-quality-testing/": {
   "modified": "2026-12-14",
   "published": "2026-09-07"
+ },
+ "/service-areas/madera-ca/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/madera-ca/asbestos-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/madera-ca/compliance-consulting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/madera-ca/environmental-site-assessments/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/madera-ca/indoor-air-quality-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/madera-ca/lead-paint-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/madera-ca/post-flood-mold-assessment/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/madera-ca/water-quality-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/minkler-ca/": {
   "modified": "2026-12-14",
