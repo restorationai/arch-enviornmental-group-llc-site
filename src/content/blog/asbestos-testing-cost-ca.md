@@ -1,10 +1,10 @@
 ---
 archetype: "blog-post"
-title: "How Much Does Asbestos Testing Cost in CA? (2026 Guide for Central Valley Homeowners)"
+title: "Asbestos Testing Cost in California: 2026 Central Valley Guide"
 h1: "How Much Does Asbestos Testing Cost in CA? (2026 Guide for Central Valley Homeowners)"
 meta_description: "Asbestos testing in California typically costs $250 to $900 depending on sample count, property size, and lab turnaround. Here's what drives the price and what to expect in the Central Valley."
 primary_keyword: "asbestos testing cost CA"
-secondary_keywords: ["how much does asbestos testing cost in CA", "asbestos testing price CA", "average cost of asbestos testing CA", "asbestos test CA", "asbestos testing near me CA", "asbestos check CA"]
+secondary_keywords: ["asbestos testing cost", "asbestos test cost", "asbestos inspection cost", "how much does asbestos testing cost in CA", "asbestos testing price CA", "average cost of asbestos testing CA", "asbestos test CA", "asbestos testing near me CA", "asbestos check CA"]
 search_intent: "transactional"
 priority: 7
 hero: "/images/blog/2026/10/asbestos-testing-cost-ca/hero.webp"
