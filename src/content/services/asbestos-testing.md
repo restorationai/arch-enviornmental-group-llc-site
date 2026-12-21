@@ -1,10 +1,10 @@
 ---
 archetype: "service-landing"
-title: "Asbestos Testing Before Removal or Remodel | Kingsburg & Fresno"
+title: "Asbestos Testing by a Certified Asbestos Inspector | Kingsburg & Fresno"
 h1: "Asbestos Testing and Inspection in Kingsburg"
 meta_description: "Planning asbestos removal or a remodel? A Certified Asbestos Consultant samples, gets accredited lab results and writes your report. Call (559) 296-2088."
 primary_keyword: "asbestos testing and inspection kingsburg"
-secondary_keywords: ["asbestos testing near me", "asbestos inspection", "asbestos test before renovation", "popcorn ceiling asbestos test", "asbestos survey"]
+secondary_keywords: ["certified asbestos inspector near me", "asbestos testing near me", "asbestos inspection", "asbestos test before renovation", "popcorn ceiling asbestos test", "asbestos survey"]
 search_intent: "local_health"
 priority: 8.1
 plan_hash: "cbe564ff70fed130"
@@ -49,7 +49,7 @@ Insurance adjusters and industrial hygienists reviewing a claim or a project fil
 
 ## What does asbestos testing and inspection cost?
 
-Typical costs for asbestos testing and inspection depend on the size of the structure, the number of suspect materials, and whether rush laboratory turnaround is needed. Most homeowners pay somewhere in the ranges below, these are industry-typical figures, not a quote from Arch Environmental Group LLC. Every project is different, and we provide a written scope before any work begins.
+Typical costs for asbestos testing and inspection depend on the size of the structure, the number of suspect materials, and whether rush laboratory turnaround is needed. Most homeowners pay somewhere in the ranges below, these are industry-typical figures, not a quote from Arch Environmental Group LLC. Every project is different, and we provide a written scope before any work begins. For what drives the price, see our [asbestos testing cost guide](/blog/asbestos-testing-cost-ca/).
 
 | Scenario | Typical industry range |
 |---|---|

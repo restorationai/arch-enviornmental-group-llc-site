@@ -33,7 +33,7 @@ Mold in Fresno tends to follow the same pattern: a slow leak behind a wall, a wi
 
 ### Asbestos and lead testing
 
-A significant portion of Fresno's housing was built before 1980, and much of the central city's residential stock dates to the postwar boom of the late 1940s through the 1960s. Homes of that era commonly contain asbestos in floor tile, duct insulation, roofing felt, and textured ceiling coatings, as well as lead-based paint on interior and exterior surfaces. Before any renovation or demolition work, a materials survey is the step that keeps a remodel from becoming a hazardous-waste incident. We collect bulk samples and provide laboratory-confirmed results that contractors and permitting offices can rely on.
+A significant portion of Fresno's housing was built before 1980, and much of the central city's residential stock dates to the postwar boom of the late 1940s through the 1960s. Homes of that era commonly contain asbestos in floor tile, duct insulation, roofing felt, and textured ceiling coatings, as well as lead-based paint on interior and exterior surfaces. Before any renovation or demolition work, a materials survey is the step that keeps a remodel from becoming a hazardous-waste incident. We collect bulk samples and provide laboratory-confirmed results that contractors and permitting offices can rely on. Read more about [asbestos testing in Fresno](/service-areas/fresno-ca/asbestos-testing/) and what [asbestos testing costs](/blog/asbestos-testing-cost-ca/).
 
 ### Indoor air quality and industrial hygiene assessments
 

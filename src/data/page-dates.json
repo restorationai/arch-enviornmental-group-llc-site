@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-21",
   "published": "2026-09-03"
  },
  "/about/": {
@@ -32,7 +32,7 @@
   "published": "2026-11-03"
  },
  "/blog/asbestos-testing-cost-ca/": {
-  "modified": "2026-12-07",
+  "modified": "2026-12-21",
   "published": "2026-09-22"
  },
  "/blog/asbestos-testing-cost-visalia-ca/": {
@@ -58,6 +58,10 @@
  "/blog/best-mold-clearance-testing-company-in-kingsburg-ca/": {
   "modified": "2026-11-26",
   "published": "2026-11-26"
+ },
+ "/blog/best-water-testing-company-in-kingsburg-ca/": {
+  "modified": "2026-12-17",
+  "published": "2026-12-17"
  },
  "/blog/black-mold-testing-cost-in-fresno-ca/": {
   "modified": "2026-12-02",
@@ -190,6 +194,10 @@
  "/blog/who-to-call-for-mold-inspection-testing-in-kingsburg-ca/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
+ },
+ "/blog/who-to-call-for-water-testing-in-fresno-ca/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
  },
  "/blog/who-to-call-for-water-testing-in-kingsburg-ca/": {
   "modified": "2026-12-07",
@@ -572,7 +580,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/fresno-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-21",
   "published": "2026-09-03"
  },
  "/service-areas/fresno-ca/allergen-testing/": {
@@ -1516,7 +1524,7 @@
   "published": "2026-09-04"
  },
  "/services/asbestos-testing/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-21",
   "published": "2026-09-04"
  },
  "/services/clearance-testing/": {
@@ -1540,7 +1548,7 @@
   "published": "2026-09-04"
  },
  "/services/lead-paint-testing/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-18",
   "published": "2026-09-04"
  },
  "/services/mold-inspection-testing/": {
