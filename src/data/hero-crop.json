@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "20b32e917ed3fb42eb7a36f25e5acd7566ae3fc6d5dae2bc7f93353b8d0615cf",
+  "subject": "three Arch Environmental branded vans",
+  "box": [
+    0.027,
+    0.4053,
+    0.973,
+    0.7989
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    386,
+    45,
+    1361,
+    767
+  ],
+  "keep_top": 0.8
+}
