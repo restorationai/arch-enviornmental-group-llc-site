@@ -21,7 +21,7 @@ rendered: true
 ---
 Arch Environmental Group LLC provides environmental testing and remediation services to property owners throughout Porterville, dispatching from our Kingsburg headquarters to address mold assessments, water intrusion investigations, air quality testing, and related environmental concerns across Tulare County. If you are dealing with a musty smell after a plumbing failure, visible growth on walls, or questions about indoor air quality following a leak or fire, this page explains what we do here and what Porterville's specific conditions mean for your property.
 
-## Restoration emergencies common in Porterville
+## Environmental concerns common in Porterville
 
 Porterville sits at the foot of the Sierra Nevada foothills, and its climate drives a predictable set of property problems. Summers are long, dry, and intensely hot, which stresses plumbing systems and causes soil to shrink away from foundations. When the wet season arrives, often concentrated into a narrow window between late fall and early spring, saturated ground and sudden runoff can overwhelm older drainage systems faster than homeowners expect. The region also sits in a valley where wildfire smoke from the surrounding foothills and the Sequoia National Forest corridor accumulates during fire season, raising indoor air quality concerns that go beyond what a standard HVAC filter handles. Porterville's housing stock includes a significant share of mid-century construction where deferred maintenance on supply lines and roof assemblies is common, and those older buildings respond poorly to even moderate moisture events.
 

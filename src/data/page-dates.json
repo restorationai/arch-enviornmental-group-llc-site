@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-12-21",
+  "modified": "2026-12-23",
   "published": "2026-09-03"
  },
  "/about/": {
@@ -24,7 +24,7 @@
   "published": "2026-09-03"
  },
  "/blog/asbestos-test-before-renovation/": {
-  "modified": "2026-10-05",
+  "modified": "2026-12-28",
   "published": "2026-08-27"
  },
  "/blog/asbestos-testing-cost-bakersfield-ca/": {
@@ -34,6 +34,10 @@
  "/blog/asbestos-testing-cost-ca/": {
   "modified": "2026-12-21",
   "published": "2026-09-22"
+ },
+ "/blog/asbestos-testing-cost-fresno-ca/": {
+  "modified": "2026-12-22",
+  "published": "2026-12-22"
  },
  "/blog/asbestos-testing-cost-visalia-ca/": {
   "modified": "2026-10-29",
@@ -82,6 +86,10 @@
  "/blog/case-study-what-a-fast-low-hassle-testing-appointment-looks-like-in-bakersfield/": {
   "modified": "2026-10-29",
   "published": "2026-10-16"
+ },
+ "/blog/case-study-what-a-good-environmental-testing-consultation-actually-looks-like/": {
+  "modified": "2026-12-27",
+  "published": "2026-12-27"
  },
  "/blog/diy-mold-test-kits-vs-professional-inspection/": {
   "modified": "2026-10-19",
@@ -146,6 +154,10 @@
  "/blog/water-testing-cost-in-kingsburg-ca/": {
   "modified": "2026-12-12",
   "published": "2026-12-12"
+ },
+ "/blog/who-to-call-for-a-lead-inspection-before-a-remodel-in-kingsburg-ca/": {
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/blog/who-to-call-for-asbestos-testing-in-bakersfield-ca/": {
   "modified": "2026-12-07",
@@ -232,7 +244,7 @@
   "published": "2026-09-03"
  },
  "/service-areas/avenal-ca/": {
-  "modified": "2026-12-15",
+  "modified": "2026-12-28",
   "published": "2026-12-15"
  },
  "/service-areas/avenal-ca/compliance-consulting/": {
@@ -252,7 +264,7 @@
   "published": "2026-12-15"
  },
  "/service-areas/bakersfield-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-06"
  },
  "/service-areas/bakersfield-ca/allergen-testing/": {
@@ -312,7 +324,7 @@
   "published": "2026-09-06"
  },
  "/service-areas/clovis-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-03"
  },
  "/service-areas/clovis-ca/allergen-testing/": {
@@ -372,7 +384,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/dinuba-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-03"
  },
  "/service-areas/dinuba-ca/allergen-testing/": {
@@ -380,7 +392,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/dinuba-ca/asbestos-testing/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-04"
  },
  "/service-areas/dinuba-ca/clearance-testing/": {
@@ -432,7 +444,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/easton-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-20"
  },
  "/service-areas/easton-ca/allergen-testing/": {
@@ -492,7 +504,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/farmersville-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-10-02"
  },
  "/service-areas/farmersville-ca/compliance-consulting/": {
@@ -520,7 +532,7 @@
   "published": "2026-12-15"
  },
  "/service-areas/fowler-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-03"
  },
  "/service-areas/fowler-ca/allergen-testing/": {
@@ -580,7 +592,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/fresno-ca/": {
-  "modified": "2026-12-21",
+  "modified": "2026-12-28",
   "published": "2026-09-03"
  },
  "/service-areas/fresno-ca/allergen-testing/": {
@@ -640,7 +652,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/hanford-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-07"
  },
  "/service-areas/hanford-ca/allergen-testing/": {
@@ -700,7 +712,7 @@
   "published": "2026-09-07"
  },
  "/service-areas/ivanhoe-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-20"
  },
  "/service-areas/ivanhoe-ca/allergen-testing/": {
@@ -760,11 +772,11 @@
   "published": "2026-09-20"
  },
  "/service-areas/kingsburg-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-10-02"
  },
  "/service-areas/lemoore-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-07"
  },
  "/service-areas/lemoore-ca/allergen-testing/": {
@@ -856,7 +868,7 @@
   "published": "2026-12-15"
  },
  "/service-areas/minkler-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-20"
  },
  "/service-areas/minkler-ca/allergen-testing/": {
@@ -916,7 +928,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/orange-cove-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-20"
  },
  "/service-areas/orange-cove-ca/allergen-testing/": {
@@ -976,7 +988,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/parlier-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-20"
  },
  "/service-areas/parlier-ca/allergen-testing/": {
@@ -1036,7 +1048,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/porterville-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-07"
  },
  "/service-areas/porterville-ca/allergen-testing/": {
@@ -1096,7 +1108,7 @@
   "published": "2026-09-07"
  },
  "/service-areas/reedley-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-03"
  },
  "/service-areas/reedley-ca/allergen-testing/": {
@@ -1156,7 +1168,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/riverdale-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-20"
  },
  "/service-areas/riverdale-ca/allergen-testing/": {
@@ -1216,7 +1228,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/sanger-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-03"
  },
  "/service-areas/sanger-ca/allergen-testing/": {
@@ -1276,7 +1288,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/selma-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-03"
  },
  "/service-areas/selma-ca/allergen-testing/": {
@@ -1336,7 +1348,7 @@
   "published": "2026-09-04"
  },
  "/service-areas/squaw-valley-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-20"
  },
  "/service-areas/squaw-valley-ca/allergen-testing/": {
@@ -1396,7 +1408,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/tulare-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-07"
  },
  "/service-areas/tulare-ca/allergen-testing/": {
@@ -1456,7 +1468,7 @@
   "published": "2026-09-07"
  },
  "/service-areas/visalia-ca/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-03"
  },
  "/service-areas/visalia-ca/allergen-testing/": {
@@ -1532,7 +1544,7 @@
   "published": "2026-09-04"
  },
  "/services/compliance-consulting/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-28",
   "published": "2026-09-04"
  },
  "/services/environmental-site-assessments/": {

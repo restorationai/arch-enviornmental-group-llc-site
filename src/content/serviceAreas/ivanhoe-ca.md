@@ -19,9 +19,9 @@ state: "CA"
 primary: false
 rendered: true
 ---
-Arch Environmental Group LLC provides environmental testing and restoration services to property owners in Ivanhoe, CA, working from its Kingsburg headquarters to reach homes and commercial buildings throughout the area. Whether a property has a suspected mold problem after a slow plumbing leak, needs air quality testing following smoke exposure, or requires assessment after a water intrusion event, the team brings field equipment and documentation to the site rather than asking owners to guess at what they cannot see.
+Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners in Ivanhoe, CA, working from its Kingsburg headquarters to reach homes and commercial buildings throughout the area. Whether a property has a suspected mold problem after a slow plumbing leak, needs air quality testing following smoke exposure, or requires assessment after a water intrusion event, the team brings field equipment and documentation to the site rather than asking owners to guess at what they cannot see.
 
-## Restoration emergencies common in Ivanhoe
+## Environmental concerns common in Ivanhoe
 
 Ivanhoe sits in the southern San Joaquin Valley, where the climate creates a specific and recurring set of conditions that stress buildings. Summers are long, dry, and intensely hot, pushing interior humidity low and causing wood framing to cycle through expansion and contraction that opens gaps in rooflines and wall assemblies. When the wet season arrives, often concentrated in short, heavy rain events between November and March, those same gaps become entry points. Flat or low-slope roofs common on older agricultural-era structures in this part of Tulare County are especially vulnerable to ponding and seam failure during those rain pulses.
 

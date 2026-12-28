@@ -19,9 +19,9 @@ state: "CA"
 primary: false
 rendered: true
 ---
-Arch Environmental Group LLC provides environmental testing and restoration services to property owners throughout Lemoore, CA. Whether you're dealing with suspected mold behind drywall, water intrusion after a plumbing failure, or the aftermath of a fire, the team dispatches from Kingsburg and brings certified testing, documentation, and remediation scoping directly to your property. If you're a homeowner, landlord, or property manager in Kings County, this is the local contact you want before conditions get worse.
+Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners throughout Lemoore, CA. Whether you're dealing with suspected mold behind drywall, water intrusion after a plumbing failure, or the aftermath of a fire, the team dispatches from Kingsburg and brings certified testing, documentation, and remediation scoping directly to your property. If you're a homeowner, landlord, or property manager in Kings County, this is the local contact you want before conditions get worse.
 
-## Restoration emergencies common in Lemoore
+## Environmental concerns common in Lemoore
 
 Lemoore sits in the southern San Joaquin Valley, where the climate creates a specific and recurring set of property risks. Summers are long and intensely dry, with temperatures that routinely push above 100°F, while winters bring dense tule fog and periodic atmospheric river events that can drop several inches of rain in a short window. That combination matters because the valley floor has limited natural drainage. When heavy rain arrives after months of drought, hardpan soils shed water quickly rather than absorbing it, and low-lying properties can see sheet flooding across yards, through garage slabs, and into crawlspaces before the storm is even over.
 

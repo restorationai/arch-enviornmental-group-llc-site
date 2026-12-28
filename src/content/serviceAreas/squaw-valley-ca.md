@@ -19,9 +19,9 @@ state: "CA"
 primary: false
 rendered: true
 ---
-Arch Environmental Group LLC provides environmental testing and restoration services to property owners in Squaw Valley, CA, covering mold assessment, water damage evaluation, air quality testing, and related remediation scoping. Operating out of Kingsburg, the team reaches Squaw Valley via Highway 99 and the Kings Canyon corridor, bringing the same documentation and testing protocols to foothill and mountain properties that larger metro clients expect.
+Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners in Squaw Valley, CA, covering mold assessment, water damage evaluation, air quality testing, and related remediation scoping. Operating out of Kingsburg, the team reaches Squaw Valley via Highway 99 and the Kings Canyon corridor, bringing the same documentation and testing protocols to foothill and mountain properties that larger metro clients expect.
 
-## Restoration emergencies common in Squaw Valley
+## Environmental concerns common in Squaw Valley
 
 Squaw Valley sits in the foothills of Fresno County, where the climate swings hard between seasons. Wet winters bring sustained rain and occasional snow at the higher elevations, and that moisture finds its way into structures through aging rooflines, inadequate flashing, and foundation gaps that expand and contract with the freeze-thaw cycle. Summers are long and dry, but the valley floor still collects runoff from the Sierra Nevada snowpack, and irrigation from surrounding agricultural land can raise soil moisture against foundations well into July. Wildfire smoke is a recurring seasonal concern, and the particulate intrusion it causes inside homes is often underestimated until air quality testing reveals elevated levels. The combination of wet winters, hot dry summers, and periodic smoke events creates a pattern of moisture-related and air quality issues that tend to compound when they go unaddressed.
 

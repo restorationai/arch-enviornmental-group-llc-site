@@ -21,7 +21,7 @@ rendered: true
 ---
 Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners throughout Sanger, from mold inspection and water intrusion and moisture assessment to air quality testing, asbestos and lead testing, and hazardous material evaluations. Because the team tests and assesses conditions rather than performing the remediation itself, its findings stay unbiased. Based in nearby Kingsburg, the team serves residential and commercial properties across the city, helping owners understand what is in their buildings and what needs to happen next.
 
-## Restoration emergencies common in Sanger
+## Environmental concerns common in Sanger
 
 Sanger sits in the heart of the San Joaquin Valley, where the combination of intense summer heat, periodic tule fog, and seasonal rain events creates conditions that stress buildings year-round. When the valley finally gets rain, often in concentrated bursts between November and March, older rooflines and aging gutters on mid-century homes can let water in faster than interior materials can handle it. Attic spaces heat to extreme temperatures in summer, accelerating the breakdown of roofing underlayment and creating the moisture cycling that feeds mold growth once cooler, wetter weather arrives. Agricultural dust, wildfire smoke drifting in from the Sierra Nevada foothills, and valley floor particulates also affect indoor air quality in ways that are easy to overlook until symptoms appear. The combination of an older housing stock, clay-heavy soils that shift with seasonal moisture changes, and a climate that swings between drought and saturation makes Sanger a place where environmental problems tend to compound quietly before they become visible.
 

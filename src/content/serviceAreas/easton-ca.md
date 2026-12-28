@@ -19,9 +19,9 @@ state: "CA"
 primary: false
 rendered: true
 ---
-Arch Environmental Group LLC provides environmental testing and restoration services to property owners throughout Easton, CA. Whether you're dealing with suspected mold after a slow plumbing leak, need air quality testing before a renovation, or are managing water intrusion in an older agricultural-era structure, the team dispatches from Kingsburg and reaches Easton properties without the lag time that comes with a distant regional office.
+Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners throughout Easton, CA. Whether you're dealing with suspected mold after a slow plumbing leak, need air quality testing before a renovation, or are managing water intrusion in an older agricultural-era structure, the team dispatches from Kingsburg and reaches Easton properties without the lag time that comes with a distant regional office.
 
-## Restoration emergencies common in Easton
+## Environmental concerns common in Easton
 
 Easton sits in the heart of the San Joaquin Valley, and the Valley's climate creates a predictable cycle of risk for local buildings. Tule fog and winter condensation drive sustained interior moisture levels that wood framing, drywall, and crawlspace insulation absorb quietly over months. When irrigation infrastructure runs near or under older properties, slow subsurface leaks can go undetected until a musty odor or soft floor finally surfaces the problem. Summer heat pushes attic temperatures high enough to accelerate off-gassing from older building materials and to stress HVAC systems that then introduce moisture imbalances when they cycle. The combination of aging housing stock, agricultural-area soil conditions, and Valley humidity swings means that mold, moisture intrusion, and indoor air quality concerns are the most common calls in this community.
 

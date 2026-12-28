@@ -21,7 +21,7 @@ rendered: true
 ---
 Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners throughout Selma, from mold inspection and air quality testing to post-water-damage mold and moisture assessment and hazardous material identification. Because the team tests and assesses conditions rather than performing the remediation itself, its findings stay unbiased. Based in nearby Kingsburg, the team reaches Selma properties promptly via Highway 99 and serves both residential homeowners and commercial property managers across the city's established neighborhoods and newer developments.
 
-## Restoration emergencies common in Selma
+## Environmental concerns common in Selma
 
 Selma sits in the heart of the San Joaquin Valley, where the climate creates a specific and recurring set of property risks. Summers are long and dry with temperatures routinely climbing past 100°F, which accelerates moisture evaporation at the surface, but can mask slow leaks behind walls and under slabs that go undetected until mold has already colonized. Winter brings the valley's notorious tule fog and periodic atmospheric river events that can deliver several inches of rain in a short window, overwhelming older drainage systems and pushing water into crawlspaces and low-lying foundations.
 

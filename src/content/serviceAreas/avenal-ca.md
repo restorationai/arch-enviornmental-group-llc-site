@@ -21,7 +21,7 @@ rendered: true
 ---
 Arch Environmental Group LLC provides environmental testing in Avenal for homeowners, landlords, and property managers who need clear answers about mold, asbestos, lead paint, air quality, and water safety before a repair or purchase moves forward. We handle the sampling and lab coordination so you get documented results, not guesswork, whether you're clearing a remediation contractor's work or screening a property before closing.
 
-## Restoration emergencies common in Avenal
+## Environmental concerns common in Avenal
 
 Avenal sits in the hot, dry southwestern corner of the San Joaquin Valley, where summer temperatures regularly push past 100 degrees and winter rain is sparse but can arrive in short, heavy bursts that overwhelm older drainage. When water does get into a building here, whether from a roof leak, an irrigation line, or a plumbing failure, the heat and low ambient humidity can mask the problem on the surface while moisture stays trapped behind walls or under flooring long enough for mold to establish. The town's agricultural and oil-field economy also means many structures, from packing sheds to older homes built for field and refinery workers, carry building materials and dust conditions that warrant testing rather than assumption, especially once a water event has occurred.
 

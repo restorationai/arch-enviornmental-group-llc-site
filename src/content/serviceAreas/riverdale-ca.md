@@ -19,9 +19,9 @@ state: "CA"
 primary: false
 rendered: true
 ---
-Arch Environmental Group LLC provides environmental testing and restoration services to property owners throughout Riverdale, CA. Whether you're dealing with suspected mold after a slow plumbing leak, need air quality testing before a renovation, or are working through the aftermath of water intrusion, our team travels from our Kingsburg headquarters to serve Riverdale residential and commercial properties directly.
+Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners throughout Riverdale, CA. Whether you're dealing with suspected mold after a slow plumbing leak, need air quality testing before a renovation, or are working through the aftermath of water intrusion, our team travels from our Kingsburg headquarters to serve Riverdale residential and commercial properties directly.
 
-## Restoration emergencies common in Riverdale
+## Environmental concerns common in Riverdale
 
 Riverdale sits in the heart of the San Joaquin Valley, and the same agricultural landscape that defines the area also shapes its property risks. Summer heat regularly pushes into triple digits, stressing roofing materials and accelerating the expansion and contraction cycles that open gaps around penetrations and flashings. When the occasional winter storm does arrive, poorly maintained gutters and flat or low-slope roofs can allow water to pond and work its way into wall cavities before anyone notices. The Valley's notoriously dense tule fog season keeps relative humidity elevated for weeks at a time during winter months, which creates the kind of persistently damp conditions where mold can establish itself quietly behind drywall or under flooring. Irrigation infrastructure throughout Fresno County also means subsurface moisture is a year-round factor for slabs and crawlspaces near agricultural parcels.
 

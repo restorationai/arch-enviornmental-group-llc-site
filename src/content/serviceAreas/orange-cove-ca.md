@@ -19,9 +19,9 @@ state: "CA"
 primary: false
 rendered: true
 ---
-Arch Environmental Group LLC provides environmental testing and restoration services to property owners throughout Orange Cove, CA. Whether you are dealing with suspected mold after a slow plumbing leak, need asbestos screening before a renovation, or are responding to water intrusion in an older home, the team dispatches from Kingsburg and works directly with your insurance carrier to move the process forward without unnecessary delay.
+Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners throughout Orange Cove, CA. Whether you are dealing with suspected mold after a slow plumbing leak, need asbestos screening before a renovation, or are responding to water intrusion in an older home, the team dispatches from Kingsburg and works directly with your insurance carrier to move the process forward without unnecessary delay.
 
-## Restoration emergencies common in Orange Cove
+## Environmental concerns common in Orange Cove
 
 Orange Cove sits in the eastern San Joaquin Valley at the foot of the Sierra Nevada foothills, and that geography shapes the damage patterns property owners here deal with most often. Summer temperatures regularly push well past 100°F, which accelerates mold colonization after any moisture event. A plumbing failure or roof leak that might give a homeowner a week to respond in a cooler climate can produce visible mold growth on drywall and wood framing within 48 to 72 hours here. Winters bring fog, occasional frost, and periodic atmospheric river storms that can overwhelm aging drainage systems and push water into crawlspaces and against slab perimeters. Agricultural irrigation infrastructure throughout the area also means that groundwater levels can shift seasonally, creating conditions where moisture wicks upward through slab foundations in ways that are not always obvious until flooring or baseboards start showing damage. Wildfire smoke from Sierra Nevada fire seasons is an additional concern, with fine particulate and odor compounds settling into HVAC systems and porous materials in homes throughout the Fresno County foothills.
 

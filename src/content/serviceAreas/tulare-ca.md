@@ -19,9 +19,9 @@ state: "CA"
 primary: false
 rendered: true
 ---
-Arch Environmental Group LLC provides environmental testing and restoration services to property owners throughout Tulare, CA. From mold assessments and air quality testing to water damage evaluation and hazardous material identification, the work is hands-on and locally grounded. Tulare properties face a specific set of conditions, and the approach here is built around what actually happens to buildings in this part of the San Joaquin Valley, not a generic checklist applied from somewhere else.
+Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners throughout Tulare, CA. From mold assessments and air quality testing to water damage evaluation and hazardous material identification, the work is hands-on and locally grounded. Tulare properties face a specific set of conditions, and the approach here is built around what actually happens to buildings in this part of the San Joaquin Valley, not a generic checklist applied from somewhere else.
 
-## Restoration emergencies common in Tulare
+## Environmental concerns common in Tulare
 
 Tulare sits in the southern San Joaquin Valley, where the climate runs between two extremes: dry, triple-digit summers and cool, wet winters that can bring sustained rainfall after months of baked, compacted soil. When rain arrives fast, the ground cannot absorb it quickly enough. That means water pools against foundations, finds its way through slab cracks, and saturates crawlspaces before a homeowner notices anything is wrong.
 
