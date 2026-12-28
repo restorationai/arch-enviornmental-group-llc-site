@@ -21,7 +21,7 @@ rendered: true
 ---
 Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners throughout Clovis, from mold inspection and air quality testing to post-water-damage mold and moisture assessment, asbestos and lead testing, and hazardous material evaluation. Because the team tests and assesses conditions rather than performing the remediation itself, its findings and any remediation oversight it provides stay unbiased. Based in Kingsburg, the team reaches Clovis via Highway 99 and Herndon Avenue, covering residential neighborhoods and commercial corridors across the city. If something in your home or building feels wrong, a musty smell after a plumbing leak, visible discoloration on drywall, or lingering air quality concerns after a nearby fire, this is the call to make.
 
-## Restoration emergencies common in Clovis
+## Environmental concerns common in Clovis
 
 Clovis sits at the eastern edge of the San Joaquin Valley, where the climate swings between dry, triple-digit summers and cool, occasionally wet winters. That combination creates predictable stress on buildings. Roof membranes and stucco exteriors that bake through July and August can develop micro-cracks that go unnoticed until the first significant rain in November or December drives water into wall cavities. Valley fog, the thick tule fog that settles across Fresno County for weeks at a time, keeps exterior surfaces damp long enough to encourage mold colonization on north-facing walls and under poorly ventilated eaves.
 

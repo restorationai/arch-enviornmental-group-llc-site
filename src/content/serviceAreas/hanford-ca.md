@@ -19,9 +19,9 @@ state: "CA"
 primary: false
 rendered: true
 ---
-Arch Environmental Group LLC provides environmental testing and restoration services to property owners throughout Hanford and the surrounding Kings County area. Whether you are dealing with suspected mold growth after a slow leak, water intrusion from a plumbing failure, or need air quality testing before or after a remediation project, the team travels from Kingsburg to serve residential and commercial properties across the city.
+Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners throughout Hanford and the surrounding Kings County area. Whether you are dealing with suspected mold growth after a slow leak, water intrusion from a plumbing failure, or need air quality testing before or after a remediation project, the team travels from Kingsburg to serve residential and commercial properties across the city.
 
-## Restoration emergencies common in Hanford
+## Environmental concerns common in Hanford
 
 Hanford sits in the southern San Joaquin Valley, where the climate creates a specific and recurring set of property problems. Summers regularly push past 100°F, which accelerates moisture evaporation at the surface while trapping humidity inside wall cavities and beneath flooring. That surface-dry, cavity-wet condition is one reason mold can colonize within days of a leak that a homeowner assumes dried on its own. Winter brings the valley's tule fog season and periodic atmospheric river storms that can dump several inches of rain in a short window, overwhelming older drainage systems and sending water under doors, through foundation cracks, and into crawlspaces. Kings County also sits in a moderate seismic zone, and ground movement over time can open gaps in stucco cladding or shift slab foundations enough to crack supply lines inside walls, creating slow leaks that go undetected for weeks.
 

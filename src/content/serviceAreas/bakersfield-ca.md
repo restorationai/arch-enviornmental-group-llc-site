@@ -19,9 +19,9 @@ state: "CA"
 primary: false
 rendered: true
 ---
-Arch Environmental Group LLC provides environmental testing and restoration services to property owners across Bakersfield and the surrounding Kern County area. From mold assessment after a slow plumbing leak to air quality testing following a fire, the work is methodical, documented, and handled by a certified team that understands the specific conditions Bakersfield buildings present. Reach us at (559) 296-2088 to schedule an assessment or get answers about a loss you are dealing with right now.
+Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners across Bakersfield and the surrounding Kern County area. From mold assessment after a slow plumbing leak to air quality testing following a fire, the work is methodical, documented, and handled by a certified team that understands the specific conditions Bakersfield buildings present. Reach us at (559) 296-2088 to schedule an assessment or get answers about a loss you are dealing with right now.
 
-## Restoration emergencies common in Bakersfield
+## Environmental concerns common in Bakersfield
 
 Bakersfield sits at the southern end of the San Joaquin Valley, where a semi-arid climate, intense summer heat, and periodic heavy rain events create a specific pattern of property damage. The city averages fewer than seven inches of rain per year, but when storms do arrive, especially in winter and early spring, drainage systems and aging roofs that have gone dry for months are poorly prepared for the surge. Water intrudes through flat or low-slope roofing, around chimney flashings, and through foundation cracks that expansive clay soils have widened over successive wet-dry cycles.
 

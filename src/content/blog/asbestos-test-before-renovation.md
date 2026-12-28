@@ -72,7 +72,7 @@ If you've already disturbed a material and are now concerned it may contain asbe
 
 You need a professional for both the testing and, if ACMs are found, the abatement. These are not DIY tasks.
 
-In California, asbestos inspectors and abatement contractors must hold specific certifications through the California Department of Public Health (CDPH). When you're vetting a firm, ask to see their CDPH certification and confirm it's current.
+In California, asbestos consultants and site surveillance technicians are certified by Cal/OSHA (the Division of Occupational Safety and Health, DOSH), and asbestos abatement contractors must register with Cal/OSHA. When you're vetting a firm, ask for their Cal/OSHA CAC or CSST number and confirm it's current in the Cal/OSHA online database.
 
 Call before:
 - Any renovation involving walls, ceilings, or floors in a pre-1985 structure

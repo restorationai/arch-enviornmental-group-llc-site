@@ -34,7 +34,7 @@ California's Division of Occupational Safety and Health (Cal/OSHA) and the South
 
 A proper asbestos survey in Dinuba follows the same protocol required by California regulations for pre-demolition and pre-renovation work: a visual inspection of all suspect materials, bulk sample collection from each homogeneous material area, and chain-of-custody submission to an accredited laboratory for polarized light microscopy (PLM) analysis.
 
-As a Certified Asbestos Consultant, the inspector conducting your survey is licensed by the California Department of Public Health, the credential required by state law to perform and sign off on asbestos assessments in California. Samples are collected using proper containment and PPE to prevent fiber release during the sampling process itself, which matters in occupied homes.
+As a Certified Asbestos Consultant, the inspector conducting your survey is certified by Cal/OSHA (the Division of Occupational Safety and Health, DOSH), the credential required by state law to perform and sign off on asbestos assessments in California. Samples are collected using proper containment and PPE to prevent fiber release during the sampling process itself, which matters in occupied homes.
 
 For renovation projects, the survey identifies which materials are asbestos-containing and which are presumed asbestos-containing, so your contractor and any abatement firm have a clear scope before work begins. For real estate transactions, the written report documents conditions at the time of inspection, a record that protects both buyers and sellers.
 

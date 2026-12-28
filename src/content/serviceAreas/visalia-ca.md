@@ -21,7 +21,7 @@ rendered: true
 ---
 Arch Environmental Group LLC provides independent environmental testing and inspection services to property owners throughout Visalia and the surrounding San Joaquin Valley. From mold inspection and air quality testing to post-water-damage mold and moisture assessment and hazardous material identification, the work is hands-on and locally grounded, not dispatched from a call center. Because the team tests and assesses conditions rather than performing the remediation itself, its findings stay unbiased. When you have a concern about your property, you need answers about what you're dealing with before you can fix it.
 
-## Restoration emergencies common in Visalia
+## Environmental concerns common in Visalia
 
 Visalia sits in the southern San Joaquin Valley, where the climate swings between dense tule fog in winter and sustained triple-digit heat in summer. That range creates predictable stress on buildings. Flat roofs and aging HVAC systems struggle when temperatures spike; condensation from poorly insulated ducts feeds mold quietly inside walls and ceilings. Winter brings the valley's notorious ground-level fog and occasional heavy rain events, when the Kings River watershed drains fast, low-lying neighborhoods in Visalia can see surface flooding that pushes water under slab edges and through garage thresholds. The valley's clay-heavy soils expand and contract with moisture, which shifts foundations and opens cracks in slabs and stem walls, pathways that let water and soil gases, including methane from agricultural decomposition, migrate into living spaces.
 
