@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-12-23",
+  "modified": "2027-01-01",
   "published": "2026-09-03"
  },
  "/about/": {
@@ -103,6 +103,10 @@
   "modified": "2026-11-14",
   "published": "2026-08-26"
  },
+ "/blog/lead-paint-testing-cost-in-bakersfield-ca/": {
+  "modified": "2026-12-29",
+  "published": "2026-12-29"
+ },
  "/blog/lead-paint-testing-cost-in-fresno-ca/": {
   "modified": "2026-11-21",
   "published": "2026-11-21"
@@ -186,6 +190,10 @@
  "/blog/who-to-call-for-black-mold-testing-in-kingsburg-ca/": {
   "modified": "2026-11-19",
   "published": "2026-11-19"
+ },
+ "/blog/who-to-call-for-lead-paint-testing-in-bakersfield-ca/": {
+  "modified": "2027-01-01",
+  "published": "2027-01-01"
  },
  "/blog/who-to-call-for-lead-paint-testing-in-fresno-ca/": {
   "modified": "2026-10-29",
@@ -303,6 +311,10 @@
   "modified": "2026-12-14",
   "published": "2026-09-06"
  },
+ "/service-areas/bakersfield-ca/new-construction-inspections/": {
+  "modified": "2026-12-29",
+  "published": "2026-12-29"
+ },
  "/service-areas/bakersfield-ca/post-flood-mold-assessment/": {
   "modified": "2026-12-14",
   "published": "2026-09-06"
@@ -362,6 +374,10 @@
  "/service-areas/clovis-ca/mold-inspection-testing/": {
   "modified": "2026-12-14",
   "published": "2026-09-03"
+ },
+ "/service-areas/clovis-ca/new-construction-inspections/": {
+  "modified": "2026-12-29",
+  "published": "2026-12-29"
  },
  "/service-areas/clovis-ca/post-flood-mold-assessment/": {
   "modified": "2026-12-14",
@@ -631,6 +647,10 @@
   "modified": "2026-12-14",
   "published": "2026-09-03"
  },
+ "/service-areas/fresno-ca/new-construction-inspections/": {
+  "modified": "2026-12-29",
+  "published": "2026-12-29"
+ },
  "/service-areas/fresno-ca/post-flood-mold-assessment/": {
   "modified": "2026-12-14",
   "published": "2026-09-04"
@@ -858,6 +878,10 @@
  "/service-areas/madera-ca/lead-paint-testing/": {
   "modified": "2026-12-15",
   "published": "2026-12-15"
+ },
+ "/service-areas/madera-ca/new-construction-inspections/": {
+  "modified": "2026-12-29",
+  "published": "2026-12-29"
  },
  "/service-areas/madera-ca/post-flood-mold-assessment/": {
   "modified": "2026-12-15",
@@ -1536,7 +1560,7 @@
   "published": "2026-09-04"
  },
  "/services/asbestos-testing/": {
-  "modified": "2026-12-21",
+  "modified": "2027-01-01",
   "published": "2026-09-04"
  },
  "/services/clearance-testing/": {
@@ -1552,7 +1576,7 @@
   "published": "2026-09-04"
  },
  "/services/hvac-duct-assessments/": {
-  "modified": "2026-12-14",
+  "modified": "2027-01-01",
   "published": "2026-09-04"
  },
  "/services/indoor-air-quality-testing/": {
@@ -1560,12 +1584,16 @@
   "published": "2026-09-04"
  },
  "/services/lead-paint-testing/": {
-  "modified": "2026-12-18",
+  "modified": "2027-01-01",
   "published": "2026-09-04"
  },
  "/services/mold-inspection-testing/": {
-  "modified": "2026-12-14",
+  "modified": "2027-01-01",
   "published": "2026-09-03"
+ },
+ "/services/new-construction-inspections/": {
+  "modified": "2026-12-28",
+  "published": "2026-12-28"
  },
  "/services/post-flood-mold-assessment/": {
   "modified": "2026-12-14",
@@ -1584,7 +1612,7 @@
   "published": "2026-09-04"
  },
  "/services/water-quality-testing/": {
-  "modified": "2026-12-14",
+  "modified": "2027-01-01",
   "published": "2026-09-04"
  },
  "/terms/": {
